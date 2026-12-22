@@ -68,6 +68,5 @@ html-starter-project/
 
 - Adding a visible or screen-reader label to the search field, which currently relies on placeholder text
 - Increasing the color contrast of the "Sign in" button
-- Applying `box-sizing: border-box` to the header so its padding does not push it wider than the screen
 - Removing element styles that only repeat browser defaults
 - Connecting the search field, buttons, and links to real pages or features
