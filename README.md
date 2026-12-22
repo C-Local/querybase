@@ -64,7 +64,7 @@ html-starter-project/
 - Offsetting page content for a fixed header
 - Adapting a layout to small screens
 
-## Possible directions for expansion
+## Possible next steps
 
 - Adding a visible or screen-reader label to the search field, which currently relies on placeholder text
 - Increasing the color contrast of the "Sign in" button
