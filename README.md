@@ -1,4 +1,4 @@
-# QueryBase Help Center
+# QueryBase
 
 A responsive help center landing page for a sample software product, built with plain HTML and CSS.
 
